@@ -61,10 +61,10 @@ public class Robot extends TimedRobot {
     SmartDashboard.putData("Auto choices", m_chooser);
 
     var slot0Configs = new Slot0Configs();
-    slot0Configs.kP = 0;
+    slot0Configs.kP = 20;
     slot0Configs.kI = 0;
-    slot0Configs.kD = 0;
-    slot0Configs.kS = 0.3;    
+    slot0Configs.kD = 5;
+    slot0Configs.kS = 0.3;
 
     motor.getConfigurator().apply(config.withSlot0(slot0Configs));
     motor.setNeutralMode(NeutralModeValue.Brake);
